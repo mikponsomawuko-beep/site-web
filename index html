@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - NTV</title>
+    <style>
+        /* Reset des marges et padding par défaut */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        h1, h2 {
+            color: #1E3D58;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        #contact {
+            padding: 40px 20px;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+        }
+
+        .contact-info {
+            text-align: center;
+        }
+
+        .contact-info ul {
+            list-style-type: none;
+            margin-top: 20px;
+        }
+
+        .contact-info ul li {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .contact-info a {
+            color: #1E3D58;
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        /* Style du bouton WhatsApp */
+        .whatsapp {
+            margin-top: 30px;
+        }
+
+        .whatsapp-button {
+            display: inline-flex;
+            align-items: center;
+            background-color: #25D366;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 30px;
+            font-size: 18px;
+            text-decoration: none;
+            transition: background-color 0.3s;
+        }
+
+        .whatsapp-button:hover {
+            background-color: #128C7E;
+        }
+
+        .whatsapp-icon {
+            width: 30px;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Page de Contact -->
+    <section id="contact">
+        <div class="container">
+            <h1>Contactez NTV</h1>
+            <p>Pour toute question, formation, ou demande de service, n'hésitez pas à nous contacter !</p>
+            
+            <div class="contact-info">
+                <h2>Nous sommes disponibles par :</h2>
+                <ul>
+                    <li><strong>Téléphone :</strong> 79644196 / 70072687</li>
+                    <li><strong>Email :</strong> <a href="mailto:mikponsomawuko@gmail.com">mikponsomawuko@gmail.com</a></li>
+                </ul>
+                
+                <!-- Bouton WhatsApp -->
+                <div class="whatsapp">
+                    <a href="https://wa.me/79644196" class="whatsapp-button" target="_blank">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/6/65/WhatsApp_icon.png" alt="WhatsApp Logo" class="whatsapp-icon">
+                        Contactez-nous sur WhatsApp
+                    </a>
+                </div>                          

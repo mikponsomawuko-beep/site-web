@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NTV - Formation et Services Informatiques</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        h1, h2 {
+            color: #1E3D58;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        header {
+            background-color: #1E3D58;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #333;
+        }
+
+        nav a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            background-color: #575757;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 40px auto;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+        }
+
+        .accueil-image {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .accueil-image img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #1E3D58;
+        }
+
+        section {
+            padding: 40px 20px;
+        }
+
+        .about-section, .services-section {
+            background-color: #e9ecef;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .services-list ul {
+            list-style: none;
+        }
+
+        .services-list li {
+            background-color: #fff;
+            margin: 10px 0;
+            padding: 10px;
+            border-radius: 5px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: white;
+        }
+
+        /* Boutons */
+        .btn {
+            display: inline-block;
+            margin: 10px;
+            padding: 12px 20px;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+        .email-btn { background: #007bff; }
+        .whatsapp-btn { background: #25D366; }
+
+        /* Champs du formulaire */
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 12px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #1E3D58;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Bienvenue chez NTV</h1>
+    <p>Formation en informatique et services de maintenance</p>
+</header>
+
+<nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#about">À propos</a>
+    <a href="#services">Formations & Services</a>
+    <a href="#galerie">Galerie</a>
+    <a href="#inscription">Inscription</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="accueil">
+    <div class="container">
+        <div class="accueil-image">
+            <img src="images/img1.png" alt="Mikponso Mawuko - NTV">
+        </div>
+
+        <h2>BIENVENUE SUR NOTRE SITE</h2>
+        <p>
+            NTV est spécialisée dans la <strong>formation en informatique bureautique</strong>
+            et la <strong>maintenance informatique</strong>.
+        </p>
+        <p>
+            Nous proposons des formations pratiques, l’installation de réseaux Wi-Fi
+            et des services d’infographie professionnels.
+        </p>
+    </div>
+</section>
+
+<section id="about" class="about-section">
+    <div class="container">
+        <h2>À propos de NTV</h2>
+        <p>
+            <strong>Mikponso Mawuko Koffi</strong>, informaticien diplômé en
+            <strong>maintenance informatique et réseau</strong>.
+        </p>
+        <p>
+<section id="about">
+    <h2>À propos de NTV</h2>
+
+    <p><strong>NTV – Formation et Services Informatiques</strong> est un centre moderne dédié à l’apprentissage pratique des métiers du numérique. 
+        Nous formons les jeunes, étudiants, travailleurs et passionnés aux outils indispensables pour réussir dans le monde professionnel.</p>
+
+    <h3>👨‍💻 Qui sommes-nous ?</h3>
+    <p><strong>NTV est fondé et dirigé par MIKPONSO Mawuko Koffi</strong>, informaticien formé au Togo, titulaire d’un <strong>niveau BT obtenu à Kara</strong>, 
+        et aujourd’hui installé dans la <strong>région maritime, à Vogan</strong>. 
+        Passionné par les nouvelles technologies, il met son expérience au service de la formation, de l’accompagnement et du dépannage informatique.</p>
+
+    <h3>🎯 Notre mission</h3>
+    <p>Donner à chaque apprenant les compétences pratiques pour :</p>
+    <ul>
+        <li>Utiliser efficacement l’ordinateur et les logiciels bureautiques</li>
+        <li>Réparer et entretenir les ordinateurs</li>
+        <li>Comprendre et installer des réseaux informatiques</li>
+        <li>Créer des contenus graphiques et digitaux</li>
+        <li>Utiliser l’intelligence artificielle au quotidien</li>
+    </ul>
+
+    <h3>📍 Localisation</h3>
+    <p>Nous sommes situés dans <strong>la région maritime, à Vogan (Togo)</strong> et ouverts à tous les apprenants motivés.</p>
+
+    <h3>📞 Contactez-nous</h3>
+    <ul>
+        <li><strong>Téléphone / WhatsApp :</strong> 70 07 26 87 / 79 64 41 98</li>
+        <li><strong>Email :</strong> mikponsomawuko@gmail.com</li>
+    </ul>
+
+    <h3>💡 Notre vision</h3>
+    <p>Former, équiper et accompagner les jeunes talents togolais afin de créer une génération capable de travailler, entreprendre et s’adapter aux métiers numériques d’aujourd’hui et de demain.</p>
+
+    <p><strong>🚀 NTV : Apprendre. Pratiquer. Progresser.</strong></p>
+</section>
+
+        </p>
+    </div>
+</section>
+
+<section id="services" class="services-section">
+    <div class="container">
+        <h2>Formations et Services</h2>
+        <div class="services-list">
+            <ul>
+                <li><section id="bureautique">
+    <h2>Logiciels de Bureau – Compétences indispensables</h2>
+
+    <p>Maîtrisez les logiciels les plus utilisés dans les entreprises et boostez votre carrière grâce à notre formation pratique et ouverte à tous.</p>
+
+    <h3>📝 Microsoft Word</h3>
+    <p>Rédigez et mettez en forme des documents professionnels : CV, rapports, courriers, fiches et plus encore.</p>
+
+    <h3>📊 Microsoft Excel</h3>
+    <p>Créez des tableaux intelligents, automatisez vos calculs et analysez vos données grâce aux formules et aux graphiques.</p>
+
+    <h3>🎨 Microsoft PowerPoint</h3>
+    <p>Produisez des présentations modernes et dynamiques pour captiver et convaincre votre public.</p>
+
+    <h3>📬 Microsoft Outlook</h3>
+    <p>Organisez vos emails, planifiez vos réunions et gérez votre calendrier comme un vrai professionnel.</p>
+
+    <h3>🌐 Internet & Navigation Web</h3>
+    <p>Recherchez de l'information efficacement et utilisez les outils essentiels en ligne : Gmail, Google, Drive, plateformes de travail, etc.</p>
+
+    <h3>🎯 Pourquoi vous former ?</h3>
+    <ul>
+        <li>Compétences demandées dans toutes les entreprises</li>
+        <li>Gain de temps et d’efficacité</li>
+        <li>Plus de chances de trouver un emploi</li>
+        <li>Certificat de fin de formation</li>
+    </ul>
+
+    <p><strong>🚀 Inscrivez-vous dès maintenant et prenez une longueur d’avance !</strong></p>
+</section>
+</li>
+                <li><section id="maintenance">
+    <h2>Maintenance Informatique – Votre PC entre de bonnes mains</h2>
+
+    <p>Découvrez toutes les compétences nécessaires pour installer, réparer et entretenir des ordinateurs comme un vrai technicien.</p>
+
+    <h3>🛠️ Diagnostic & Dépannage</h3>
+    <p>Apprenez à détecter les pannes matérielles et logicielles, et à proposer des solutions rapides et efficaces.</p>
+
+    <h3>💾 Installation de Systèmes</h3>
+    <p>Maîtrisez l’installation et la configuration de Windows, des pilotes, des logiciels et outils essentiels.</p>
+
+    <h3>🧹 Nettoyage & Optimisation</h3>
+    <p>Nettoyez et optimisez les performances d’un PC : suppression de virus, fichiers inutiles, accélération du système.</p>
+
+    <h3>🔗 Réseaux de Base</h3>
+    <p>Comprenez le fonctionnement d’un réseau local, configurez les connexions et partagez les ressources.</p>
+
+    <h3>🔐 Sécurité Informatique</h3>
+    <p>Protégez les appareils et les données contre les virus, malwares et attaques en ligne.</p>
+
+    <h3>🎯 Pourquoi suivre cette formation ?</h3>
+    <ul>
+        <li>Compétence recherchée partout</li>
+        <li>Possibilité de travailler à son propre compte</li>
+        <li>Résolution de pannes en autonomie</li>
+        <li>Certificat de fin de formation</li>
+    </ul>
+
+    <p><strong>🚀 Inscrivez-vous maintenant et devenez un technicien qualifié !</strong></p>
+</section>
+</li>
+                <li><section id="reseau">
+    <h2>Réseau Informatique – Connectez le monde</h2>
+
+    <p>Maîtrisez les bases des réseaux informatiques et découvrez comment les données circulent d’un ordinateur à l’autre.</p>
+
+    <h3>🌍 Comprendre les Réseaux</h3>
+    <p>Découvrez les types de réseaux (LAN, WAN, Wi-Fi), leurs usages et leur importance dans le monde moderne.</p>
+
+    <h3>🔌 Câblage & Connexions</h3>
+    <p>Apprenez à assembler et tester des câbles réseau, à connecter des postes et à créer un réseau local fonctionnel.</p>
+
+    <h3>📡 Routeurs & Switches</h3>
+    <p>Configurez les équipements réseaux, partagez la connexion Internet et organisez un réseau d’entreprise.</p>
+
+    <h3>🌐 Adressage IP</h3>
+    <p>Comprenez comment les ordinateurs communiquent grâce aux adresses IP, au masque de sous-réseau et au DHCP.</p>
+
+    <h3>🔐 Sécurité Réseau</h3>
+    <p>Protégez le réseau contre les intrusions, gérez les accès Wi-Fi et mettez en place de bonnes pratiques de sécurité.</p>
+
+    <h3>🎯 Pourquoi suivre cette formation ?</h3>
+    <ul>
+        <li>Compétence recherchée dans les entreprises modernes</li>
+        <li>Possibilité d’évolution vers administration réseau et cybersécurité</li>
+        <li>Pratique réelle avec équipements</li>
+        <li>Certificat de fin de formation</li>
+    </ul>
+
+    <p><strong>🚀 Inscrivez-vous maintenant et apprenez à connecter les systèmes et les personnes !</strong></p>
+</section>
+</li>
+                <li><section id="infographie">
+    <h2>Infographie & Design Graphique – Créez, Imaginez, Inspirez</h2>
+
+    <p>Donnez vie à vos idées grâce à l’infographie ! Apprenez à créer des visuels professionnels pour entreprises, réseaux sociaux et événements.</p>
+
+    <h3>🎨 Création Graphique</h3>
+    <p>Maîtrisez les outils comme Photoshop, Illustrator ou Canva pour concevoir logos, affiches, flyers, cartes et bannières.</p>
+
+    <h3>🖼️ Retouche & Manipulation d’Images</h3>
+    <p>Améliorez la qualité des photos, supprimez des fonds, ajustez les couleurs et créez des montages créatifs.</p>
+
+    <h3>🧩 Composition & Mise en Page</h3>
+    <p>Apprenez les règles visuelles pour organiser les textes, couleurs, images et typographies de façon harmonieuse.</p>
+
+    <h3>📢 Graphisme Marketing</h3>
+    <p>Créez des visuels adaptés à la publicité, aux réseaux sociaux et aux campagnes d’entreprise.</p>
+
+    <h3>💡 Travaux Pratiques</h3>
+    <p>Réalisation de logos, affiches d’événements, brochures, visuels Facebook/WhatsApp, cartes de visite et plus encore.</p>
+
+    <h3>🎯 Pourquoi suivre cette formation ?</h3>
+    <ul>
+        <li>Compétence très recherchée par les entreprises et entrepreneurs</li>
+        <li>Possibilité de travailler en freelance et gagner de l’argent</li>
+        <li>Créativité + pratique sur des projets réels</li>
+        <li>Certificat de fin de formation</li>
+    </ul>
+
+    <p><strong>🚀 Inscrivez-vous maintenant et devenez un créateur visuel exceptionnel !</strong></p>
+</section>
+<li>
+    <section id="ia">
+    <h2>Maîtrise de l’Intelligence Artificielle – Travaillez plus vite et mieux</h2>
+
+    <p>Découvrez comment utiliser l’IA pour gagner du temps, créer du contenu, automatiser vos tâches et booster votre productivité personnelle et professionnelle.</p>
+
+    <h3>🤖 Introduction à l’IA</h3>
+    <p>Comprenez ce qu’est l’intelligence artificielle, comment elle fonctionne et pourquoi elle transforme le monde du travail.</p>
+
+    <h3>💬 IA Générative (ChatGPT & Co)</h3>
+    <p>Apprenez à utiliser ChatGPT pour rédiger textes, résumés, cours, emails, idées de projet, scripts, plans et bien plus encore.</p>
+
+    <h3>🎨 IA pour la Création Graphique</h3>
+    <p>Créez des images, logos, affiches et contenus visuels avec les outils d’IA modernes (Midjourney, Canva AI, Bing Image Creator…).</p>
+
+    <h3>📊 IA pour le Travail de Bureau</h3>
+    <p>Automatisez vos documents Word, Excel, PowerPoint et analyses avec des assistants intelligents.</p>
+
+    <h3>🧪 Projets Réels & Scénarios Pratiques</h3>
+    <p>Rédiger un rapport complet, créer un CV, concevoir une affiche, construire un plan d’affaire ou une stratégie marketing assistée par IA.</p>
+
+    <h3>🎯 Pourquoi suivre cette formation ?</h3>
+    <ul>
+        <li>Travail plus rapide grâce à l’automatisation</li>
+        <li>Compétence moderne recherchée partout</li>
+        <li>Utile dans tous les métiers (commerce, formation, bureautique, IT…)</li>
+        <li>Certificat de fin de formation</li>
+    </ul>
+
+    <p><strong>🚀 Inscrivez-vous maintenant et devenez un utilisateur expert de l’IA !</strong></p>
+</section>
+
+</li></li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="galerie">
+    <div class="container">
+        <h2>📸 Nos séances de formation</h2>
+        <div class="gallery">
+            <img src="images/img2.png" alt="Formation informatique NTV">
+            <img src="images/img3.png" alt="Formation informatique NTV">
+            <img src="images/img4.jpg" alt="Formation Informatique">
+        </div>
+    </div>
+</section>
+
+<!-- 🚀 FORMULAIRE D’INSCRIPTION -->
+<section id="inscription">
+    <div class="container">
+        <h2>Inscription en ligne</h2>
+
+        <form action="mailto:mikponsomawuko@gmail.com"
+              method="post"
+              enctype="text/plain">
+
+            <label>Nom :</label>
+            <input type="text" name="Nom" required>
+
+            <label>Prénom :</label>
+            <input type="text" name="Prénom" required>
+
+            <label>Date de naissance :</label>
+            <input type="date" name="Date de naissance" required>
+
+            <label>Lieu de naissance :</label>
+            <input type="text" name="Lieu de naissance" required>
+
+            <label>Choisir une formation :</label>
+            <select name="Formation" required>
+                <option value="">-- Sélectionnez --</option>
+                <option>Informatique bureautique</option>
+                <option>Maintenance informatique</option>
+                <option>Infographie</option>
+                <option>Création de site web</option>
+            </select>
+
+            <button type="submit">Envoyer l'inscription</button>
+        </form>
+
+        <br>
+        <a href="https://wa.me/22879644198" class="btn whatsapp-btn">💬 WhatsApp : 79644198</a>
+
+        <h3>Paiement Mobile</h3>
+        <p><strong>📱 Moov Money :</strong> *155# ou envoyez : <strong>79644198</strong></p>
+        <p><strong>💳 Yass :</strong> Payez au : <strong>70072687</strong></p>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="container">
+        <h2>Contact</h2>
+        <p><section id="contact" style="padding: 40px; background: #f4f4f4;">
+    <h2 style="text-align: center; margin-bottom: 20px;">Contactez-nous</h2>
+    <p style="text-align: center; max-width: 600px; margin: 0 auto 20px;">
+        Pour inscription, informations ou services informatiques, contactez NTV par WhatsApp, appel ou formulaire.
+    </p>
+
+    <!-- Boutons rapides -->
+    <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; margin-bottom: 30px;">
+        <a href="https://wa.me/22879644198" target="_blank" style="
+            padding:12px 20px; background:#25D366; color:white; text-decoration:none; border-radius:5px;">
+            📱 WhatsApp : 79 64 41 98
+        </a>
+        
+        <a href="tel:+22879644198" style="
+            padding:12px 20px; background:#007bff; color:white; text-decoration:none; border-radius:5px;">
+            📞 Appeler : 79 64 41 98
+        </a>
+
+        <a href="tel:+22870072687" style="
+            padding:12px 20px; background:#0056b3; color:white; text-decoration:none; border-radius:5px;">
+            ☎️ Appel Unique : 70 07 26 87
+        </a>
+
+        <a href="mailto:mikponsomawuko@gmail.com" style="
+            padding:12px 20px; background:#333; color:white; text-decoration:none; border-radius:5px;">
+            ✉️ Email
+        </a>
+    </div>
+
+    <!-- Formulaire -->
+    <form action="" method="POST" style="
+        max-width: 600px; margin: 0 auto; background:white; padding:20px; border-radius:8px;
+        box-shadow:0 2px 8px rgba(0,0,0,0.15);">
+        
+        <label>Nom complet</label>
+        <input type="text" name="nom" required style="
+            width:100%; padding:10px; margin:8px 0 15px; border:1px solid #ccc; border-radius:4px;">
+
+        <label>Numéro WhatsApp / Téléphone</label>
+        <input type="tel" name="telephone" required style="
+            width:100%; padding:10px; margin:8px 0 15px; border:1px solid #ccc; border-radius:4px;">
+
+        <label>Email</label>
+        <input type="email" name="email" style="
+            width:100%; padding:10px; margin:8px 0 15px; border:1px solid #ccc; border-radius:4px;">
+
+        <label>Message</label>
+        <textarea name="message" rows="5" required style="
+            width:100%; padding:10px; margin:8px 0 20px; border:1px solid #ccc; border-radius:4px;"></textarea>
+
+        <button type="submit" style="
+            width:100%; padding:12px; background:#008000; color:white; border:none;
+            border-radius:5px; font-size:16px; cursor:pointer;">
+            📩 Envoyer le message
+        </button>
+    </form>
+
+    <p style="text-align:center; margin-top:20px; font-size:14px;">
+        📍 Région Maritime – Vogan, Togo
+    </p>
+</section>
+</p>
+        
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 NTV - Formation et Services Informatiques</p>
+</footer>
+
+</body>
+</html>
